@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Si vous utilisez ce modèle ou ces simulations, merci de citer ce dépôt."
+title: "hokma-math : ressources mathématiques reproductibles (modèle de maîtrise avec incertitude, simulations probabilistes)"
+type: software
+authors:
+  - name: "Hokma Académie"
+    website: "https://academie.hokma.ci"
+version: 0.1.0
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/Hokma-edtech/reproducible-math"
+keywords: [adaptive learning, knowledge tracing, Beta distribution, Bayesian inference, Monte Carlo, Markov chains, martingales, reproducibility, education]
